@@ -1,0 +1,5 @@
+cluster,age,days_since_last_purchase,avg_order_value,total_orders,final_price,discount_percent,time_on_page,price_sensitivity,engagement_score
+0,37.58,34.53,3224.44,7.08,2868.82,13.96,160.79,0.0,2.68
+1,40.43,35.18,3644.8,7.9,2194.91,18.45,157.87,0.01,2.63
+2,37.82,36.68,3687.43,7.54,2624.78,17.06,204.65,0.01,3.41
+3,38.44,34.4,3256.26,7.95,2037.37,24.07,195.18,0.02,3.25

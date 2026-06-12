@@ -1,0 +1,6 @@
+query,intent,routing_method,timestamp,tool_used,latency_ms
+Recommend casual sneakers under ₹4000 for daily wear,product_recommendation,llm_classification,2026-06-07T18:42:02.923839,product_recommendation,3573
+Can I return a discounted product after 7 days?,policy_qa,keyword_match,2026-06-07T18:42:10.388171,policy_qa,1537
+Suggest products for a premium customer who prefers black formal shoes,product_recommendation,llm_classification,2026-06-07T18:42:14.208105,product_recommendation,4897
+Which customer segment seems most price-sensitive?,analytics,keyword_match,2026-06-07T18:42:21.658929,analytics,48
+Summarise the top three retrieved products and explain why they fit casual wear,review_summary,keyword_match,2026-06-07T18:42:27.264066,review_summary,1816
